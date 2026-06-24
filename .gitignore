@@ -1,0 +1,14 @@
+# Third-party clone (fetched by setup.sh) — not committed
+ProPainter/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Tool scratch + outputs
+_dewatermark_tmp/
+*_clean.mp4
+*_preview.png
+results/
